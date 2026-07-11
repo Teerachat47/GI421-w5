@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: 75d505cb36e37324e8269eb1f59ff413
+  m_SerializeEntries:
+  - m_GUID: 234703cae2af4b747a5860860ab662c3
+    m_Address: Assets/ArtAssets/3d model/mountain_terrain.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3914daeb6f5c3594e8c25216e8863b3f
+    m_Address: Assets/ArtAssets/3d model/Moving_Castle_LOD.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - model
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 5c474487a416e9a4b9ff81f6c00837ad, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d35ca2f5c84b1b6428ae91d786549a7d, type: 2}
+    - {fileID: 11400000, guid: 1680c0bd405c82341bf13c4d855b8e12, type: 2}
